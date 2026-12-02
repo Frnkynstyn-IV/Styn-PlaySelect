@@ -4,7 +4,7 @@ A modern, high-performance Linux controller remapper for the DualShock 4 and Dua
 
 ## 👋 A Quick Note from the Developer
 
-Hey there! I want to be totally upfront with anyone using this. I am an absolute beginner in Rust, and this project is heavily vibecoded (AI-assisted). I started building this a while ago to solve my own needs on Linux, and I have been slowly iterating on it and releasing updates ever since. Please keep this in mind if you decide to look through the source code! I am learning as I go and really appreciate any constructive feedback.
+Hey there! I want to be totally upfront with anyone using this. I am new Rust, and this project is heavily assisted by AI. I started building this a while ago to solve my own needs on Linux, and I have been slowly iterating on it and releasing updates ever since. Please keep this in mind if you decide to look through the source code. I am learning as I go and really appreciate any constructive feedback. Thanks.
 
 ## ✨ Features
 
@@ -37,8 +37,6 @@ cargo build --release
 ```
 
 ### Latest Release: UI Overhaul
-
-**Project Note:** Just a quick reminder that I am an absolute beginner in Rust and this project is heavily vibecoded (AI-assisted). I am learning as I go and appreciate any feedback on this ongoing journey!
 
 **Added**
 * ✨ **Luxury UI Typography:** Integrated the Playfair Display font to make page titles and sidebar navigation buttons feel premium and elegant.
