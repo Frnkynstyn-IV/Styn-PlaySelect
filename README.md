@@ -2,7 +2,7 @@
 
 A modern, high-performance Linux controller remapper for the DualShock 4 and DualSense (PS5) controllers. Built with a native `egui` interface, it gives you total control over your controller without the bloat.
 
-## 👋 A Quick Note from the Developer
+## 👋 A Quick Note
 
 Hey there! I want to be totally upfront with anyone using this. I am new Rust, and this project is heavily assisted by AI. I started building this a while ago to solve my own needs on Linux, and I have been slowly iterating on it and releasing updates ever since. Please keep this in mind if you decide to look through the source code. I am learning as I go and really appreciate any constructive feedback. Thanks.
 
@@ -31,7 +31,7 @@ Because the app needs to interact with hardware, you will need to install a udev
 If you prefer to build from source, make sure you have the Rust toolchain installed:
 
 ```bash
-git clone https://github.com/Frnkynstyn-IV/StynPS-PlaySelect-.git
+git clone https://github.com/Frnkynstyn-IV/Styn-PlaySelect.git
 cd StynPS-PlaySelect-
 cargo build --release
 ```
